@@ -11,3 +11,10 @@ nvm --> node version manager
 
 nvm use 24
 
+
+GitHub COMANDO
+
+git status --> mira el estado del repositorio
+git add . --> añade todo los archivos al stage estacion
+git commit -m "Aumetando mi manual"
+git push origin main --> subir cambios al github
