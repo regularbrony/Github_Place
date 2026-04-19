@@ -18,3 +18,5 @@ git status --> mira el estado del repositorio
 git add . --> añade todo los archivos al stage estacion
 git commit -m "Aumetando mi manual"
 git push origin main --> subir cambios al github
+
+git log --> Permite ver los titulos de los cambios realizados
