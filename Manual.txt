@@ -1,0 +1,13 @@
+touch --> crear archivos
+touch ejemplo.txt
+
+ls --> listar archivos
+
+Eliminar archivo 
+rm -R package.json
+
+node --> manjador de javascript para el de del bakend
+nvm --> node version manager
+
+nvm use 24
+
